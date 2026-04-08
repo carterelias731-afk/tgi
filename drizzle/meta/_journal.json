@@ -1,0 +1,34 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1775642355782,
+      "tag": "0000_quick_maggott",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1775642543136,
+      "tag": "0001_tiny_marrow",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1775642794397,
+      "tag": "0002_worthless_storm",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "5",
+      "when": 1775643427817,
+      "tag": "0003_futuristic_cardiac",
+      "breakpoints": true
+    }
+  ]
+}
